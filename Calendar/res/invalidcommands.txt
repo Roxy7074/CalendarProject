@@ -1,0 +1,6 @@
+create event "Team Standup" from 2025-05-13T10:00 to 2025-05-13T10:15
+create an event "Invalid Command" on 2025-05-14
+edit event subject "Team Standup" from 2025-05-13T10:00 to 2025-05-13T10:15 with "Daily Standup"
+print events 2025-05-13
+show status at 2025-05-13T10:00
+exit

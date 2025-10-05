@@ -1,0 +1,23 @@
+How to use the GUI:
+run java -jar Program.jar or run main with configurations --mode gui
+
+Viewing the schedule:
+Year, month, day at the top are used to see a list of up to 10 events scheduled on or after that date.
+Creating Event:
+Click Create Event button.
+Subject & starttime are required
+If end time is left blank, it will default to an 8am-5pm
+Description, Location, Privacy are also optional
+Click OK to create the event
+
+Editing an event:
+In the schedule view, you can click on the event and click
+edit selected event.
+Change anything you desire in the menu and click ok to save.
+Cancel if you change your mind and do not want to make changes.
+
+Managing Multiple Calendars:
+To switch between calendars, just click active calendar dropdown.
+U can create a new one by clicking create calendar next to it.
+There are fields for the name and the timezone.
+Once you do that, you are able to change calendars via the dropdown
